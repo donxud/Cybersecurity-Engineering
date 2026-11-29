@@ -13,6 +13,7 @@ This portfolio contains technical articles, architecture designs, research, and 
 - [PHP2Shell: Enterprise-Wide Exposure, Investigation, and Defensive Validation](https://github.com/donxud/PHP2Shell-Security-Investigation) — PHP runtime vulnerability exposure assessment, asset inventory, investigation, remediation, and defensive validation.
 - [Microsoft 365 Outage (November 2026): Incident Analysis and Response Playbook](https://github.com/donxud/M365-Outage-Nov2026-IR) — Analysis of a Microsoft 365 service outage, customer-side incident response, and operational resilience when cloud communication and security services are disrupted.
 - [NoisyTCP (CVE-2026-99288): Linux Blue Team Playbook](https://github.com/donxud/NoisyTCP-Blue-Team-Playbook) — Linux kernel denial-of-service risk assessment, host checks, SIEM detections, SOAR workflows, mitigation, and recovery.
+- [CSRF Explained: Attack Mechanisms, Prevention & SOC Detection](security-operations/csrf-explained.md) — A practical guide to Cross-Site Request Forgery, SameSite cookies, CSRF tokens, Fetch Metadata, secure web application design, defensive testing, and SOC monitoring.
 
 ### AI Security
 
