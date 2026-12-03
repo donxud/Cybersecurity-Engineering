@@ -3,8 +3,6 @@
 **AI Security | Security Architecture | Microsoft Sentinel | Defender XDR | Identity & Network Security | December 2026**
 
 > **Scope:** Defensive engineering and authorized testing. This is a standalone field guide to the enterprise AI-gateway pattern and the security operations that surround it. Product names are examples, not endorsements. The sample logs and rules are illustrative and require adaptation to your actual schemas.
->
-> *Lineage: the core "AI gateway vs. AI security gateway" model was popularized in a Chinese-language explainer on 大模型网关 by 计算机大白 ("Computer Dabai"). This guide re-frames it for defenders and adds a threat model, SOC detection content, and incident-response procedures.*
 
 ```mermaid
 flowchart LR
