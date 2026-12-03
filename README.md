@@ -19,7 +19,8 @@ This portfolio contains technical articles, architecture designs, research, and 
 ### AI Security
 
 - [Building an AI-Assisted SOC: From Microsoft Sentinel Detection to Governed Response](ai-security/building-an-ai-assisted-soc.md) — An AI-assisted workflow for detection, investigation, and response, with analyst approvals for high-risk actions.
-
+- [Securing Enterprise AI Gateways: Architecture, Egress Controls, SOC Detection, and Incident Response](ai-security/ai-gateway-security-field-guide.md) — A practical guide to AI gateway architecture, LLM security controls, Zero Trust, agent-tool authorization, Microsoft Sentinel/Defender XDR threat hunting, network egress monitoring, and AI incident response.
+  
 ### Network Security
 
 - [BGP Hijacking Explained: How It Happens and How to Defend Against It](network-security/bgp-hijacking-explained.md) — Recent routing incidents, the limits of route origin validation, and how network and SOC teams can detect, mitigate, and investigate traffic diversion.
