@@ -20,6 +20,7 @@ This portfolio contains technical articles, architecture designs, research, and 
 
 - [Building an AI-Assisted SOC: From Microsoft Sentinel Detection to Governed Response](ai-security/building-an-ai-assisted-soc.md) — An AI-assisted workflow for detection, investigation, and response, with analyst approvals for high-risk actions.
 - [Securing Enterprise AI Gateways: Architecture, Egress Controls, SOC Detection, and Incident Response](ai-security/ai-gateway-security.md) — A practical guide to AI gateway architecture, LLM security controls, Zero Trust, agent-tool authorization, Microsoft Sentinel/Defender XDR threat hunting, network egress monitoring, and AI incident response.
+- [CoSnitch (CVE-2026-24301): Microsoft Copilot Prompt Injection, Data Exfiltration & SOC Defense](ai-security/cosnitch-copilot-prompt-injection-soc-case.md) — Technical case study covering unauthorized prompt execution, OAuth connector abuse, memory poisoning, Sentinel/Defender XDR investigations, Zero Trust controls, and AI incident response.
   
 ### Network Security
 
