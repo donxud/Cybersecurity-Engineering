@@ -4,8 +4,14 @@ I'm a Vancouver-based cybersecurity professional with hands-on experience in inc
 
 This portfolio contains technical articles, architecture designs, research, and practical examples drawn from my professional experience and ongoing learning.
 
-## Articles & Research
-
+## Featured Research & Projects
+| Area | Featured Project | Technical Focus |
+|---|---|---|
+| **AI-Assisted SOC** | [Building an AI-Assisted SOC](ai-security/building-an-ai-assisted-soc.md) | Microsoft Sentinel, Defender XDR, KQL, AI investigation and governed response |
+| **AI Threat Intelligence** | [BabidiGhost AI-Assisted Intrusion Analysis](security-operations/babidighost-ai-agent-threat-analysis.md) | AI-agent abuse, threat hunting, persistence, incident response |
+| **Zero Trust Architecture** | [Zero Trust and Identity Security](network-security/Zero_Trust_Identity_Security.md) | IEEE 802.1X, NAC, RADIUS, microsegmentation |
+| **Vulnerability Investigation** | [PHP2Shell Security Investigation](https://github.com/donxud/PHP2Shell-Security-Investigation) | Enterprise exposure assessment, threat analysis and remediation |
+---
 ### Security Operations & Incident Response
 
 - [BabidiGhost: AI-Assisted Intrusion Campaign — Threat Intelligence & SOC Playbook](security-operations/babidighost-ai-agent-threat-analysis.md) — Investigation of AI-enabled intrusions, Metabase exploitation, credential abuse, persistence, and practical Defender XDR, Sentinel, PostgreSQL, and YARA threat hunting.
