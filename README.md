@@ -21,6 +21,7 @@ This portfolio contains technical articles, architecture designs, research, and 
 - [NoisyTCP (CVE-2026-99288): Linux Blue Team Playbook](https://github.com/donxud/NoisyTCP-Blue-Team-Playbook) — Linux kernel denial-of-service risk assessment, host checks, SIEM detections, SOAR workflows, mitigation, and recovery.
 - [CSRF Explained: Attack Mechanisms, Prevention & SOC Detection](security-operations/csrf-explained.md) — A practical guide to Cross-Site Request Forgery, SameSite cookies, CSRF tokens, Fetch Metadata, secure web application design, defensive testing, and SOC monitoring.
 - [CORS Misconfigurations: Practical Validation, Detection Engineering, and Incident Response](security-operations/cors-vulnerabilities.md) — Enterprise-focused analysis of CORS security risks, API configuration, browser protections, Microsoft Sentinel KQL hunting, NGFW/proxy telemetry, and incident-response workflows.
+- [NemesIIS-CVE-2026-142748-Defensive-Playbook](https://github.com/donxud/NemesIIS-CVE-2026-142748-Defensive-Playbook) — Defensive research on NemesIIS (CVE-2026-142748), covering IIS/ASP.NET exposure, Microsoft Sentinel and Defender XDR threat hunting, machine-key security, and incident response.
 
 ### AI Security
 
