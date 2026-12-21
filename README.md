@@ -22,7 +22,7 @@ This portfolio contains technical articles, architecture designs, research, and 
 - [CSRF Explained: Attack Mechanisms, Prevention & SOC Detection](security-operations/csrf-explained.md) — A practical guide to Cross-Site Request Forgery, SameSite cookies, CSRF tokens, Fetch Metadata, secure web application design, defensive testing, and SOC monitoring.
 - [CORS Misconfigurations: Practical Validation, Detection Engineering, and Incident Response](security-operations/cors-vulnerabilities.md) — Enterprise-focused analysis of CORS security risks, API configuration, browser protections, Microsoft Sentinel KQL hunting, NGFW/proxy telemetry, and incident-response workflows.
 - [NemesIIS-CVE-2026-142748-Defensive-Playbook](https://github.com/donxud/NemesIIS-CVE-2026-142748-Defensive-Playbook) — Defensive research on NemesIIS (CVE-2026-142748), covering IIS/ASP.NET exposure, Microsoft Sentinel and Defender XDR threat hunting, machine-key security, and incident response.
-- [Defensive research on USB2Shell (CVE-2026-98232)(https://github.com/donxud/NemesIIS-CVE-2026-142748-Defensive-Playbook)](https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook), covering Linux kernel security, USB attack surface management, Sentinel/Defender XDR threat hunting, vulnerability remediation, and incident response.
+- [Defensive research on USB2Shell (CVE-2026-98232)](https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook), covering Linux kernel security, USB attack surface management, Sentinel/Defender XDR threat hunting, vulnerability remediation, and incident response.
 
 ### AI Security
 
