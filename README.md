@@ -33,6 +33,7 @@ This portfolio contains technical articles, architecture designs, research, and 
   
 ### Network Security
 
+- [Cisco ASA/FTD CVE-2026-131524 — Defensive Engineering & SOC Playbook](https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook) — Critical SSL VPN vulnerability analysis, NGFW exposure assessment, patch validation, Microsoft Sentinel and Defender XDR detection engineering, threat hunting, and incident response.
 - [BGP Hijacking Explained: How It Happens and How to Defend Against It](network-security/bgp-hijacking-explained.md) — Recent routing incidents, the limits of route origin validation, and how network and SOC teams can detect, mitigate, and investigate traffic diversion.
 - [DNS Hijacking Explained: How It Happens and How to Defend Against It](network-security/dns-hijacking-explained.md) — Recent DNS hijacking incidents, defenses for domains and resolvers, and a SOC playbook for containment and exposure assessment.
 - [Zero Trust Architecture and Identity Security: IEEE 802.1X, NAC, and Dynamic VLANs](network-security/Zero_Trust_Identity_Security.md) — A practical guide to EAP-TLS, RADIUS, dynamic VLAN assignment, identity-aware access control, microsegmentation, and automated security response.
