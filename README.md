@@ -34,6 +34,7 @@ This portfolio contains technical articles, architecture designs, research, and 
 - [CoSnitch (CVE-2026-24301): Microsoft Copilot Prompt Injection, Data Exfiltration & SOC Defense](ai-security/cosnitch-copilot-prompt-injection-soc-case.md) — Technical case study covering unauthorized prompt execution, OAuth connector abuse, memory poisoning, Sentinel/Defender XDR investigations, Zero Trust controls, and AI incident response.
 - [AI-Agent-Security-Projects](https://github.com/donxud/AI-Agent-Security-Projects) 15 hands-on AI agent security engineering projects covering prompt injection, MCP security, tool authorization, RAG access control, sandboxing, red teaming, detection engineering, and governance.
 - [Enterprise-AI-Adoption-Blueprint](https://github.com/donxud/Enterprise-AI-Adoption-Blueprint) Independent self-study of enterprise AI adoption, covering technology-neutral solution architecture, business use cases, AI security, data governance, evaluation frameworks, and implementation planning.
+- [Deception-Defense-AI-Agents](https://github.com/donxud/Deception-Defense-AI-Agents) Independent cybersecurity self-study exploring AI-agent defensive deception, deterministic decoys, synthetic honeytokens, offline simulation, and SOC detection concepts. Not for production use.
   
 ### Network Security
 
