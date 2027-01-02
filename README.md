@@ -27,6 +27,7 @@ This portfolio contains technical articles, architecture designs, research, and 
 ### AI Security
 
 - [AI-Agent Intrusion Campaigns — Defensive Engineering & SOC Playbook](https://github.com/donxud/AI-Agent-Swarm-Defense-Engineering) — Analysis of ARTEX, LOLA, and AI-assisted intrusion campaigns, featuring Microsoft Sentinel and Defender XDR threat hunting, identity protection, behavioral detection, and incident response.
+- [Desktop-AI-Device-Privacy-Security-Self-Study](https://github.com/donxud/Desktop-AI-Device-Privacy-Security-Self-Study) Independent cybersecurity self-study of desktop AI application telemetry, device fingerprinting, privacy risks, endpoint security controls, vendor risk assessment, and defensive incident response.
 - [AI Honeypots and Defensive Deception](https://github.com/donxud/AI-Honeypots-Defensive-Deception-Self-Study) Independent self-study of AI honeypots, defensive deception, Mantis, agent tarpits, and canary-based detection, with Microsoft Sentinel threat hunting and SOC incident response.
 - [NotC2 — AWS AI-Powered C2 Defensive Self-Study](https://github.com/donxud/NotC2-AWS-AI-C2-Self-Study) — AWS-native C2 research, Bedrock and IAM security, Microsoft Sentinel KQL hunting, cloud detection engineering, and incident response.
 - [Building an AI-Assisted SOC: From Microsoft Sentinel Detection to Governed Response](ai-security/building-an-ai-assisted-soc.md) — An AI-assisted workflow for detection, investigation, and response, with analyst approvals for high-risk actions.
